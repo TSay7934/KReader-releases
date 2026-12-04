@@ -1,0 +1,51 @@
+KReader 专有软件许可协议
+Copyright © 2026 TSay. All rights reserved.
+
+一、权利归属
+KReader（以下简称“本软件”，包括其可执行程序、安装包、更新程序、文档及相关素材）
+为 TSay 的专有财产，受著作权法及国际著作权条约保护。
+
+二、许可范围
+在遵守本协议的前提下，您可以将本软件安装并用于个人、非商业目的。
+本协议未明确授予的权利均由 TSay 保留。
+
+三、限制
+未经 TSay 事先书面许可，您不得：
+1. 复制、发布、出租、出售、转授权或以其他方式向第三方提供本软件；
+2. 修改、翻译、反向工程、反编译或反汇编本软件；
+3. 移除或更改本软件中的版权声明、商标或其他权利标识；
+4. 将本软件用于商业用途。
+本软件包含的第三方开源组件依其各自许可证授权，相关条款见 THIRD-PARTY-NOTICES。
+
+四、免责声明
+本软件按“现状”提供，不附带任何明示或默示的保证。在适用法律允许的最大范围内，
+TSay 不对因使用或无法使用本软件而产生的任何直接或间接损失承担责任。
+
+五、协议终止
+您违反本协议任一条款时，本许可自动终止，您应立即停止使用并删除本软件的全部副本。
+
+--------------------------------------------------------------------------
+
+KReader Proprietary Software License
+Copyright © 2026 TSay. All rights reserved.
+
+KReader, including its executables, installers, updates, documentation and assets, is the
+proprietary property of TSay and is protected by copyright law and international treaties.
+
+Subject to this agreement, you may install and use KReader for personal, non-commercial
+purposes. All rights not expressly granted are reserved by TSay.
+
+Without prior written permission from TSay, you may not: copy, publish, rent, sell,
+sublicense or otherwise make KReader available to third parties; modify, translate,
+reverse engineer, decompile or disassemble it; remove or alter any copyright or other
+proprietary notice; or use it for commercial purposes.
+
+Third-party open-source components are licensed under their respective licenses; see
+THIRD-PARTY-NOTICES.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, TSAY SHALL NOT BE LIABLE FOR ANY DIRECT OR INDIRECT DAMAGES ARISING
+FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+This license terminates automatically if you breach any term; you must then stop using
+KReader and delete all copies.
