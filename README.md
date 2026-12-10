@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 **Thoughtfully made, down to every detail.**
 
-A local reader for eBooks, PDFs, and comics, available on Windows and Android. Linux support is coming soon. Fully offline, with no ads, no accounts, and no cloud tracking.
+A local reader for eBooks, PDFs, and comics (`EPUB / AZW3 / MOBI / FB2 / PDF / CBZ / TXT / Markdown`), available on **Windows, Android, and Linux**. Fully offline, with no ads, no accounts, and no cloud tracking.
 
 ---
 
@@ -48,12 +48,13 @@ Thank you for choosing KReader, and for making it a part of your everyday readin
 
 ---
 
-## Download & Installation (v1.1)
+## Download & Installation (v1.2)
 
 Visit [Releases](https://github.com/TSay7934/KReader-releases/releases) to download the installers and the `SHA256SUMS.txt` checksum file.
 
-- **Windows**: Download `KReader_1.1.0_x64-setup.exe`. The installer is per-user and does not require administrator privileges. Since I have not purchased a commercial code-signing certificate, Windows SmartScreen may display a warning on the first launch. If this happens, select **More info** → **Run anyway**.
-- **Android**: Requires **Android 7.0 (API 24) or later**. Download `KReader-1.1.0-universal.apk` (universal architecture build). Allow installation from unknown sources when prompted, then proceed with the installation.
+- **Windows**: Download `KReader_1.2.0_x64-setup.exe`. The installer is per-user and does not require administrator privileges. Since I have not purchased a commercial code-signing certificate, Windows SmartScreen may display a warning on the first launch. If this happens, select **More info** → **Run anyway**.
+- **Android**: Requires **Android 7.0 (API 24) or later**. Download `KReader-1.2.0-universal.apk` (universal architecture build). Allow installation from unknown sources when prompted, then proceed with the installation.
+- **Linux (Debian / Ubuntu x64)**: Download `KReader_1.2.0_amd64.deb` and install with `sudo apt install ./KReader_1.2.0_amd64.deb`.
 
 ---
 

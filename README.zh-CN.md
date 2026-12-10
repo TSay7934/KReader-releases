@@ -4,7 +4,7 @@
 
 **认真做好每一处。**
 
-一款面向 Windows 与 Android 的本地电子书（Linux即将到来）、PDF 与漫画阅读器。完全离线运行，无广告、无账号、无云端追踪。
+一款面向 **Windows、Android 与 Linux** 的本地电子书、PDF 与漫画阅读器（支持 `EPUB / AZW3 / MOBI / FB2 / PDF / CBZ / TXT / Markdown`）。完全离线运行，无广告、无账号、无云端追踪。
 
 ---
 
@@ -48,12 +48,13 @@ v1.1 是 KReader 第一个足够成熟、可以正式交到用户手中的版本
 
 ---
 
-## 下载与安装（v1.1）
+## 下载与安装（v1.2）
 
 前往 [Releases](https://github.com/TSay7934/KReader-releases/releases) 获取安装包与 `SHA256SUMS.txt` 校验文件：
 
-- **Windows**：下载 `KReader_1.1.0_x64-setup.exe`（当前用户安装，无需管理员权限）。由于未购买商业代码签名证书，首次运行若触发 SmartScreen 提示，点击「更多信息」→「仍要运行」即可。
-- **Android**：需要 **Android 7.0（API 24）及以上**，下载 `KReader-1.1.0-universal.apk`（通用架构），允许安装未知来源应用后直接安装。
+- **Windows**：下载 `KReader_1.2.0_x64-setup.exe`（当前用户安装，无需管理员权限）。由于未购买商业代码签名证书，首次运行若触发 SmartScreen 提示，点击「更多信息」→「仍要运行」即可。
+- **Android**：需要 **Android 7.0（API 24）及以上**，下载 `KReader-1.2.0-universal.apk`（通用架构），允许安装未知来源应用后直接安装。
+- **Linux（Debian / Ubuntu x64）**：下载 `KReader_1.2.0_amd64.deb`，执行 `sudo apt install ./KReader_1.2.0_amd64.deb` 安装。
 
 ---
 
